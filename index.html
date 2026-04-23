@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OneLife4All – Key Things as Human</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #f5f7fa;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* ── Hero ── */
+    header {
+      background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+      color: #fff;
+      text-align: center;
+      padding: 72px 24px 56px;
+    }
+    header h1 {
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+    }
+    header p {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      opacity: 0.9;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* ── Main grid ── */
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 32px;
+      color: #1a73e8;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 2px 12px rgba(0,0,0,.08);
+      padding: 28px 24px;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0,0,0,.12);
+    }
+
+    .card-icon {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+    .card h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* ── Quote ── */
+    blockquote {
+      background: #e8f0fe;
+      border-left: 5px solid #1a73e8;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 28px;
+      font-style: italic;
+      margin: 56px 0 0;
+      font-size: 1.05rem;
+      color: #333;
+    }
+    blockquote cite {
+      display: block;
+      margin-top: 8px;
+      font-style: normal;
+      font-weight: 600;
+      color: #1a73e8;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.875rem;
+      color: #888;
+      border-top: 1px solid #e0e0e0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌍 OneLife4All</h1>
+    <p>One life — shared by all. A guide to the key things that matter most as a human being.</p>
+  </header>
+
+  <main>
+    <h2 class="section-title">Key Things as Human</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-icon">🫀</div>
+        <h2>Health &amp; Well-being</h2>
+        <p>Take care of your body and mind. Sleep well, eat nourishing food, move regularly, and seek support when you need it.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💧</div>
+        <h2>Clean Water &amp; Food</h2>
+        <p>Access to safe drinking water and nutritious food is a fundamental human right and the foundation of life itself.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🏠</div>
+        <h2>Shelter &amp; Safety</h2>
+        <p>Everyone deserves a safe place to call home — a space that provides security, warmth, and belonging.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">❤️</div>
+        <h2>Love &amp; Relationships</h2>
+        <p>Meaningful connections with family, friends, and community give life its deepest richness and purpose.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📚</div>
+        <h2>Education &amp; Growth</h2>
+        <p>Learning never stops. Curiosity, knowledge, and continuous growth empower us to reach our full potential.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🎯</div>
+        <h2>Purpose &amp; Meaning</h2>
+        <p>A sense of purpose — knowing why you are here and what you contribute — is central to a fulfilling life.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🌿</div>
+        <h2>Nature &amp; Environment</h2>
+        <p>We are part of the natural world. Respecting and preserving our environment sustains life for future generations.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⚖️</div>
+        <h2>Fairness &amp; Justice</h2>
+        <p>Every person deserves dignity, equal rights, and fair treatment regardless of origin, gender, or belief.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">😊</div>
+        <h2>Joy &amp; Play</h2>
+        <p>Happiness, laughter, creativity, and play are not luxuries — they are essential to the human spirit.</p>
+      </div>
+
+    </div>
+
+    <blockquote>
+      "In the end, just three things matter: how well we have lived, how well we have loved, and how well we have learned to let go."
+      <cite>— Jack Kornfield</cite>
+    </blockquote>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 OneLife4All &mdash; One life, shared by all humanity.</p>
+  </footer>
+
+</body>
+</html>
